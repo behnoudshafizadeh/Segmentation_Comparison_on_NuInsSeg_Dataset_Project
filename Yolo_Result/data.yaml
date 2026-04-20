@@ -1,0 +1,6 @@
+names:
+- Nuclei
+nc: 1
+test: ../test/images
+train: /content/drive/MyDrive/BioTech/336-train custom segmentation/yolo_dataset/train
+val: /content/drive/MyDrive/BioTech/336-train custom segmentation/yolo_dataset/valid
