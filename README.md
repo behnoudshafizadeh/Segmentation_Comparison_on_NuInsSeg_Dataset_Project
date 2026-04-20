@@ -236,28 +236,6 @@ Both notebooks are designed to run on **Google Colab** with GPU acceleration.
 
 ---
 
-## Push to GitHub
-
-```bash
-cd "d:\Master in Genova_And_Others_Projects\EM-platelet_NuInsSeg_Projects\Segmentation_Comparison_on_NuInsSeg_Dataset_Project"
-
-# Initialize and configure
-git init
-git branch -M main
-
-# (Optional) Track large files with Git LFS
-git lfs install
-git lfs track "*.pt"
-git add .gitattributes
-
-# Stage and commit
-git add .
-git commit -m "Initial commit: NuInsSeg nuclei segmentation comparison (Detectron2 vs YOLOv8)"
-
-# Add remote and push
-git remote add origin https://github.com/behnoudshafizadeh/Segmentation_Comparison_on_NuInsSeg_Dataset_Project.git
-git push -u origin main
-```
 
 > **Note:** Make sure to first create the repository on GitHub at https://github.com/new before running the push commands. If the repo already has content, use `git pull --rebase origin main` before pushing.
 
