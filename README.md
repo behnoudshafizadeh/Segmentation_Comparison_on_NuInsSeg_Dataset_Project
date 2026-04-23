@@ -236,11 +236,6 @@ Both notebooks are designed to run on **Google Colab** with GPU acceleration.
 
 ---
 
-
-> **Note:** Make sure to first create the repository on GitHub at https://github.com/new before running the push commands. If the repo already has content, use `git pull --rebase origin main` before pushing.
-
----
-
 ## References
 
 - **NuInsSeg Dataset**: Mahbod, A., et al. "NuInsSeg: A Fully Annotated Dataset for Nuclei Instance Segmentation of H&E Stained Histological Images." *arXiv:2308.01760*, 2023.
